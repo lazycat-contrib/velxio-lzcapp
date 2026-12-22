@@ -12,8 +12,8 @@ application:
         - src: file:///lzcapp/pkg/content/lazycat-injects/lzc-file-chooser-inject.js
 services:
   velxio:
-    # upstream: ghcr.io/davidmonterocrespo24/velxio:master@sha256:7866bdf378656dee329e351ec5d5ba5c2e157db80d222dadfe7d78098b6ffdbe
-    image: ghcr.1ms.run/davidmonterocrespo24/velxio:master@sha256:7866bdf378656dee329e351ec5d5ba5c2e157db80d222dadfe7d78098b6ffdbe
+    # upstream: ghcr.io/davidmonterocrespo24/velxio:master@sha256:a5d377f203a08743194e8bc04c485fe5b25d2c8ddcf1c2a46caee4ed6cc5ded7
+    image: ghcr.1ms.run/davidmonterocrespo24/velxio:master@sha256:a5d377f203a08743194e8bc04c485fe5b25d2c8ddcf1c2a46caee4ed6cc5ded7
     user: root
     environment:
       - DATA_DIR=/app/data
